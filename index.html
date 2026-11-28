@@ -562,6 +562,17 @@
     document.querySelectorAll(".catchip").forEach(c => c.setAttribute("aria-pressed","false"));
     $("q").focus();
   });
+  // Hide categories that have no products in CATALOG (runs once on load)
+  function hideEmptyCategories(){
+    const used = new Set(CATALOG.map(p => p.cat));
+    document.querySelectorAll(".catchip").forEach(chip => {
+      if(!used.has(chip.dataset.cat)) chip.remove();
+    });
+    Array.from($("cat").options).forEach(opt => {
+      if(opt.value !== "" && !used.has(opt.value)) opt.remove();
+    });
+  }
+  hideEmptyCategories();
   // Popular category chips: set the category dropdown and run a search
   document.querySelectorAll(".catchip").forEach(chip => {
     chip.addEventListener("click", () => {
