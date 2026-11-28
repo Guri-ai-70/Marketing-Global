@@ -349,7 +349,7 @@
     <div class="whygrid">
       <div class="whyitem"><h3><span class="whyicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>Search once</h3><p>One search checks Amazon, eBay and AliExpress — no more opening five tabs yourself.</p></div>
       <div class="whyitem"><h3><span class="whyicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></span>Better prices</h3><p>Compare across stores in seconds and land on the best value for what you need.</p></div>
-      <div class="whyitem"><h3><span class="whyicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.5 6 .9-4.35 4.25 1 6L12 16.8 6.65 19.65l1-6L3.3 9.4l6-.9Z"/></svg></span>Curated picks</h3><p>Our Editor's Choice and Best Value tags help you skip the junk and find what's worth buying.</p></div>
+      <div class="whyitem"><h3><span class="whyicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.5 6 .9-4.35 4.25 1 6L12 16.8 6.65 19.65l1-6L3.3 9.4l6-.9Z"/></svg></span>Curated picks</h3><p>Hand-picked items help you skip the junk and find what's worth buying.</p></div>
       <div class="whyitem"><h3><span class="whyicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.4 8.4 8 9 4.6-.6 8-4 8-9V6Z"/><path d="m9 12 2 2 4-4"/></svg></span>Shop with confidence</h3><p>We link you straight to the official stores — you buy safely on the platform you already trust.</p></div>
     </div>
   </section>
@@ -370,11 +370,11 @@
   //  Leave badge out for no tag.
   const CATALOG = [
     {name:"Wooden Travel Chess Set", emoji:"♟️", img:"", price:24, cat:"Toys & Games", src:"Amazon", ship:"fast",
-     badge:"seller", rating:4.6, reviews:1284, why:"Folding magnetic board — great quiet gift for a young chess fan.", url:"#"},
+     why:"Folding magnetic board — great quiet gift for a young chess fan.", url:"#"},
     {name:"Glass Chess Board, Deluxe", emoji:"♛", img:"", price:39, cat:"Toys & Games", src:"eBay", ship:"cheap",
-     badge:"editor", rating:4.4, reviews:312, why:"Elegant gift-grade set for older players and collectors.", url:"#"},
+     why:"Elegant gift-grade set for older players and collectors.", url:"#"},
     {name:"3-in-1 Wood Game Box", emoji:"🎲", img:"", price:18, cat:"Toys & Games", src:"AliExpress", ship:"cheap",
-     badge:"value", rating:4.2, reviews:876, why:"Chess, checkers, backgammon — best value for casual play.", url:"#"},
+     why:"Chess, checkers, backgammon — best value for casual play.", url:"#"},
     {name:"Mini LED Desk Lamp", emoji:"💡", img:"", price:14, cat:"Home & Kitchen", src:"AliExpress", ship:"cheap",
      why:"Warm dimmable light, popular budget desk upgrade.", url:"#"},
     {name:"Bluetooth Earbuds (ANC)", emoji:"🎧", img:"", price:46, cat:"Electronics", src:"Amazon", ship:"fast",
@@ -517,9 +517,10 @@
           ${ratingHTML(p.rating, p.reviews)}
           <p class="blurb">${esc(p.why)}</p>
           <div class="meta">
-            <span class="price">$${price}</span>
+            <span class="price">about $${price}</span>
             <span class="src">${esc(p.src)}</span>
           </div>
+          <p class="sec-note" style="margin:4px 0 0">Check the store for the current price.</p>
           <a class="pick" href="${dest}" target="_blank" rel="noopener noreferrer">View pick</a>
         </div>
       </article>`;
